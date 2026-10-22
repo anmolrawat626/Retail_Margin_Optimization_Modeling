@@ -14,7 +14,7 @@ The trained machine learning models are wrapped in a **Flask Web Application & R
 
 ## 🚀 Live Demo & API Endpoint
 
-* **Web UI:** [https://retail-margin-optimization.onrender.com/](https://retail-margin-optimization.onrender.com/) *(Replace with your actual Render URL)*
+* **Web UI:** [https://retail-margin-optimization.onrender.com/](https://retail-margin-optimization-modeling.onrender.com/) *(Replace with your actual Render URL)*
 * **REST API Endpoint:** `POST /api/predict`
 
 ---
